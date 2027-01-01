@@ -1,0 +1,101 @@
+fitur,grup,porsi_gain
+sinyal_rata,buatan sendiri,0.204735
+guest_device,transaksi/profil,0.178615
+signal_01,transaksi/profil,0.175608
+signal_05,transaksi/profil,0.0377726
+z_nominal_akun,buatan sendiri,0.0377218
+pair_age_days,transaksi/profil,0.0328844
+session_seconds,transaksi/profil,0.032726
+currency,transaksi/profil,0.0308886
+sinyal_maks,buatan sendiri,0.0282812
+nominal_per_batas,buatan sendiri,0.0237573
+nominal_per_acuan,buatan sendiri,0.0219734
+dev_90d_new_device,riwayat,0.0217171
+account_location_match,transaksi/profil,0.0147738
+signal_09,transaksi/profil,0.0111741
+travel_km,transaksi/profil,0.0074298
+signal_03,transaksi/profil,0.00535925
+nominal_per_keranjang,buatan sendiri,0.00500992
+signal_02,transaksi/profil,0.00454854
+signal_04,transaksi/profil,0.00378077
+porsi_perangkat_ini_30h,buatan sendiri,0.00269397
+hour,transaksi/profil,0.00253638
+dev_90d_cross_area,riwayat,0.00244526
+nominal_per_rata_akun_30h,buatan sendiri,0.00235214
+z_nominal_merchant,buatan sendiri,0.00234339
+signal_16,transaksi/profil,0.00221267
+signal_14,transaksi/profil,0.00197484
+signal_07,transaksi/profil,0.00196231
+nominal_per_rata_toko_30h,buatan sendiri,0.00192962
+signal_13,transaksi/profil,0.00190101
+basket_ref_rp,transaksi/profil,0.0017589
+reference_amount_rp,transaksi/profil,0.00162645
+merchant_category,transaksi/profil,0.00139246
+signal_15,transaksi/profil,0.0013515
+signal_12,transaksi/profil,0.00127865
+profile_age_days,transaksi/profil,0.00122164
+amount_rp,transaksi/profil,0.00119163
+latency_ms,transaksi/profil,0.00118176
+akun_perangkat_30h,buatan sendiri,0.00116487
+detik_sejak_akun,buatan sendiri,0.00109854
+detik_sejak_perangkat,buatan sendiri,0.00108944
+merchant_age_days,transaksi/profil,0.00101541
+account_age_days,transaksi/profil,0.000979874
+device_age_days,transaksi/profil,0.000973976
+signal_08,transaksi/profil,0.000956572
+merchant_region,transaksi/profil,0.000934172
+perangkat_vs_akun_30h,buatan sendiri,0.000929129
+market_area_distance,transaksi/profil,0.000925599
+battery_pct,transaksi/profil,0.000917909
+signal_06,transaksi/profil,0.00091577
+limit_rp,transaksi/profil,0.000908311
+signal_10,transaksi/profil,0.000897513
+dev_90d_value_k,riwayat,0.00089665
+screens,transaksi/profil,0.000872805
+service_fee_rp,transaksi/profil,0.000816855
+acct_7d_value_k,riwayat,0.000807011
+cart_items,transaksi/profil,0.000784566
+network_zone,transaksi/profil,0.000771541
+signal_11,transaksi/profil,0.000770232
+laju_toko,buatan sendiri,0.00076846
+laju_akun,buatan sendiri,0.000744617
+brand,transaksi/profil,0.00072697
+browser,transaksi/profil,0.000702761
+acct_90d_value_k,riwayat,0.000680096
+region,transaksi/profil,0.000668272
+detik_sejak_merchant,buatan sendiri,0.000652026
+provider,transaksi/profil,0.000617252
+home_region,transaksi/profil,0.000615579
+acct_14d_value_k,riwayat,0.000591943
+account_group,transaksi/profil,0.000585152
+porsi_tamu_akun_30h,buatan sendiri,0.000570038
+dev_30d_value_k,riwayat,0.000542477
+shop_3d_value_k,riwayat,0.000532978
+dev_14d_value_k,riwayat,0.000499392
+outlet_class,transaksi/profil,0.000477271
+shop_7d_value_k,riwayat,0.000474444
+shop_14d_value_k,riwayat,0.000458909
+acct_30d_value_k,riwayat,0.000436734
+shop_30d_micro,riwayat,0.000435479
+shop_1d_value_k,riwayat,0.00043342
+origin_app,transaksi/profil,0.000430113
+merchant_segment,transaksi/profil,0.000423292
+acct_90d_micro,riwayat,0.000419559
+acct_3d_value_k,riwayat,0.000412229
+shop_90d_micro,riwayat,0.000401338
+shop_90d_slow,riwayat,0.000399799
+shop_90d_digital,riwayat,0.00037879
+shop_90d_value_k,riwayat,0.000373497
+acct_90d_reward,riwayat,0.000365616
+entry_point,transaksi/profil,0.000364273
+shop_30d_value_k,riwayat,0.000354565
+language,transaksi/profil,0.000351128
+laju_perangkat,buatan sendiri,0.000351009
+acct_1d_value_k,riwayat,0.000344772
+shop_90d_cashin,riwayat,0.000333456
+transaction_type,transaksi/profil,0.000328615
+shop_7d_web,riwayat,0.000323318
+shop_30d_foreign,riwayat,0.000319385
+saved_recipients,transaksi/profil,0.000319
+shop_30d_digital,riwayat,0.000311034
+acct_90d_discount,riwayat,0.000308479

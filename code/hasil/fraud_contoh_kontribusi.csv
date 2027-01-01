@@ -1,0 +1,21 @@
+jenis,fitur,nilai,kontribusi_logit,kontribusi_rata_fraud
+false alarm,signal_01,100,1.57098,0.392547
+false alarm,pair_age_days,0,1.12617,0.345707
+false alarm,currency,3,0.764794,0.0709044
+false alarm,signal_05,83,0.616709,0.178434
+false alarm,amount_rp,1.728e+06,0.593328,0.0617699
+false alarm,session_seconds,16,0.484628,0.0581519
+false alarm,service_fee_rp,22100,0.480884,0.0524817
+false alarm,signal_09,82,0.387289,0.0853699
+false alarm,signal_03,81,0.385166,0.0359584
+false alarm,guest_device,1,0.281824,0.192592
+fraud lolos,service_fee_rp,50000,0.721728,0.0524817
+fraud lolos,amount_rp,1.9106e+07,0.633436,0.0617699
+fraud lolos,signal_03,78,0.374163,0.0359584
+fraud lolos,reference_amount_rp,922000,-0.332845,0.0213908
+fraud lolos,signal_01,66,0.295769,0.392547
+fraud lolos,signal_05,42,-0.272161,0.178434
+fraud lolos,hour,5,0.206556,0.00418938
+fraud lolos,guest_device,0,-0.159788,0.192592
+fraud lolos,signal_02,64,0.158506,0.0529283
+fraud lolos,signal_07,67,0.154352,0.0171358

@@ -1,0 +1,3 @@
+jenis,event_id,hari,probabilitas,peringkat_harian,nominal_rp,reference_amount_rp,guest_device,pair_age_days,account_location_match,currency,session_seconds,hour,signal_01,signal_05,signal_09,sinyal_rata,sinyal_hilang
+false alarm,3898050,168,0.947831,1,1728000,111000,1,0,1,3,16,20,100,83,82,68.125,0
+fraud lolos,1392928,172,0.0259785,1581,19106000,922000,0,83,1,0,52,5,66,42,46,55.9333,1

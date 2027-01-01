@@ -1,0 +1,3 @@
+skor,rata_semua,rata_antrean,aktual_semua,aktual_antrean,log_loss,geser,kemiringan
+sebelum kalibrasi,0.0125608,0.433536,0.011286,0.316,0.045703,-0.172357,0.967779
+sesudah kalibrasi,0.0118241,0.397804,0.011286,0.316,0.0455091,-0.172357,0.967779

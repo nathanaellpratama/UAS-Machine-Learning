@@ -1,0 +1,10 @@
+perbandingan,model_a,model_b,selisih_recall,bawah,atas
+"menambah 432 riwayat, regresi logistik",Regresi logistik | 80 + 432 riwayat,"Regresi logistik | 80 transaksi + profil, normal 5%",-0.00567074,-0.0106446,-0.00139488
+"menambah 432 riwayat, LightGBM",LightGBM | 80 + 432 riwayat,"LightGBM | 80 transaksi + profil, normal 10%",-0.00230374,-0.00721507,0.00299968
+"menambah 432 riwayat, XGBoost",XGBoost | 80 + 432 riwayat,XGBoost | 80 transaksi + profil,0.00318979,-0.000537839,0.00687782
+hanya 432 riwayat vs 80 fitur,XGBoost | 432 riwayat saja,XGBoost | 80 transaksi + profil,-0.209463,-0.220753,-0.197835
+60 fitur terpilih vs 512 fitur,XGBoost | 60 terpilih,XGBoost | 80 + 432 riwayat,-0.00354421,-0.00977656,0.00266854
+100 fitur terpilih vs 512 fitur,XGBoost | 100 terpilih,XGBoost | 80 + 432 riwayat,-0.00513911,-0.00924468,-0.000532995
+kode kategori nominal vs berurutan,"XGBoost | 80 fitur, kode kategori nominal",XGBoost | 80 transaksi + profil,0.00318979,-0.00105626,0.00759233
+undersampling 20% vs semua baris normal,XGBoost | 80 transaksi + profil,"XGBoost | 80 fitur, tanpa undersampling",-0.000531632,-0.00407601,0.00283493
+"XGBoost vs regresi logistik, 80 fitur",XGBoost | 80 transaksi + profil,Regresi logistik | 80 transaksi + profil,0.0262272,0.0171691,0.0344394
