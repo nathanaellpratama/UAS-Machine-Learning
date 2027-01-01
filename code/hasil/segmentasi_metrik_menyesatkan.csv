@@ -1,0 +1,4 @@
+segmentasi,r2,r2_pola,persen_voucher_min,persen_voucher_max,persen_malam_min,persen_malam_max,persen_pagi_min,persen_pagi_max,persen_kategori_utama_min,persen_kategori_utama_max,sesi_per_pesanan_min,sesi_per_pesanan_max
+"Indeks aktivitas saja, 4 cluster",0.364963,0.0466252,33.2268,43.6982,32.9738,40.4674,16.4636,19.7664,56.8746,60.6185,0.541974,1.71112
+"RFM, 10 cluster",0.255672,0.0623841,32.9028,47.6164,33.6255,39.7864,16.4913,19.864,56.6728,64.5845,0.477229,5.63813
+"Indeks aktivitas + 3 PC pola, 10 cluster",0.374383,0.230854,17.0998,73.1108,21.6377,66.2772,4.38079,29.5187,35.0526,78.0662,0.42352,4.83319
