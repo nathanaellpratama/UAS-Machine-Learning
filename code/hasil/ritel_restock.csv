@@ -1,0 +1,3 @@
+kebijakan,karton,unit_dipesan,biaya_rata_juta,biaya_p95_juta,unit_sisa_rata,unit_kurang_rata
+tanpa pengaman,535720,3.43955e+06,2484.22,2534.91,475508,502178
+pengaman kuantil 80%,715688,4.58942e+06,1851.36,1879.98,1.26883e+06,145632

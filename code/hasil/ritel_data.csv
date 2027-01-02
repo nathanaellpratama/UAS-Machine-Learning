@@ -1,0 +1,4 @@
+bagian,pekan,baris,rata_unit,persen_nol,persen_diskon,persen_pajangan,persen_acara
+train,148,4736000,39.5082,4.32462,28.0246,12.8932,13.9992
+validation,4,128000,47.6806,3.57734,28.1078,12.8188,14.8438
+test,4,128000,,,28.0695,12.9875,18.75

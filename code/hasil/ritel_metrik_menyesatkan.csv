@@ -1,0 +1,5 @@
+prediksi,pasangan,wape,rmse,bias_persen,unit_aktual,unit_prediksi
+selalu nol,34,100,1.81497,-100,138,0
+rata-rata 52 pekan,34,107.441,1.52282,-18.5061,138,112.462
+LightGBM L1 rasio,34,102.667,1.40635,-12.6928,138,120.484
+LightGBM Poisson rasio,34,104.689,1.38351,1.22166,138,139.686
