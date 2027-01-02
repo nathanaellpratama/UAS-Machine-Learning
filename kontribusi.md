@@ -7,7 +7,7 @@ Semua anggota wajib membaca dan menyetujui file ini sebelum dikumpulkan.
 | Nama | NIM | Akun GitHub | Pekerjaan | Pull request yang sudah di-merge |
 |---|---|---|---|---|
 | Nathanael Liongky Pratama | 101032300014 | [nathanaellpratama](https://github.com/nathanaellpratama) | Kode, tes, dan notebook ketiga tugas di `code/`, serta ketiga CSV prediksi. Versi awalnya ditulis dengan Claude Code. | [Ritel dan kode bersama](https://github.com/telkom-ml-kelompok-7-2026/UAS-Machine-Learning/pull/1), [Fraud](https://github.com/telkom-ml-kelompok-7-2026/UAS-Machine-Learning/pull/2), [Segmentasi](https://github.com/telkom-ml-kelompok-7-2026/UAS-Machine-Learning/pull/3) |
-| Prasta Arya Seta | 101032330051 | [kwa23](https://github.com/kwa23) | Merge pull request #1, #2, dan #3, pembuatan dan pengecekan `laporan.pdf`, melengkapi `kontribusi.md`. | Laporan dan kontribusi  |
+| Prasta Arya Seta | 101032330051 | [kwa23](https://github.com/kwa23) | Merge pull request #1, #2, dan #3, pembuatan dan pengecekan `laporan.pdf`, melengkapi `kontribusi.md`. | [Laporan dan kontribusi](https://github.com/telkom-ml-kelompok-7-2026/UAS-Machine-Learning/pull/4)  |
 
 Repo kelompok: https://github.com/telkom-ml-kelompok-7-2026/UAS-Machine-Learning
 
