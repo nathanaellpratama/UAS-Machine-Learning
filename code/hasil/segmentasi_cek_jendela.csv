@@ -1,0 +1,55 @@
+representasi,algoritma,k,r2_jendela_awal,r2,layak
+Indeks aktivitas saja,KMeans,8,0.391821,0.397323,False
+Indeks aktivitas saja,KMeans,6,0.384152,0.388038,False
+Indeks aktivitas saja,KMeans,4,0.363413,0.365007,False
+Indeks aktivitas + 3 PC pola,Ward,10,0.363236,0.364716,False
+Indeks aktivitas + 3 PC pola,KMeans,12,0.362092,0.377956,False
+Indeks aktivitas + 3 PC pola,Ward,9,0.361451,0.359366,False
+Indeks aktivitas + 3 PC pola (sampel 8000),KMeans,10,0.360101,0.372754,False
+Indeks aktivitas + 3 PC pola,KMeans,10,0.357823,0.374659,True
+Indeks aktivitas + 3 PC pola,Ward,8,0.353044,0.355994,False
+Indeks aktivitas + 3 PC pola (sampel 8000),KMeans,9,0.353017,0.367772,False
+Indeks aktivitas + 3 PC pola,Ward,6,0.352891,0.346002,False
+Indeks aktivitas + 3 PC pola,KMeans,9,0.352375,0.369435,True
+Indeks aktivitas + 3 PC pola,GMM,10,0.352362,0.369556,False
+Indeks aktivitas + 3 PC pola,KMeans,8,0.345072,0.361804,True
+Indeks aktivitas + 3 PC pola,GMM,9,0.343623,0.360931,True
+Indeks aktivitas + 3 PC pola,KMeans,6,0.342441,0.347997,True
+Indeks aktivitas + 3 PC pola,GMM,8,0.336733,0.351363,False
+Indeks aktivitas + 3 PC pola,GMM,6,0.326972,0.315848,False
+PLS 5 komponen,KMeans,12,0.326463,0.351631,False
+Indeks aktivitas + 3 PC pola,KMeans,4,0.325776,0.329647,True
+PLS 5 komponen,KMeans,10,0.322456,0.343363,True
+PLS 5 komponen,KMeans,9,0.321387,0.339745,True
+"Indeks + pola, bobot pola 0,8",KMeans,9,0.317962,0.334344,True
+PLS 5 komponen,KMeans,6,0.313057,0.318139,True
+PLS 5 komponen,KMeans,8,0.312263,0.332806,False
+PCA 8 komponen,KMeans,12,0.30656,0.31375,False
+31 fitur dibakukan,KMeans,12,0.302263,0.305688,False
+PCA 8 komponen,KMeans,10,0.299569,0.302757,True
+PCA 8 komponen,KMeans,9,0.299421,0.301458,True
+RFM (3 fitur),Ward,10,0.295315,0.250487,False
+PLS 5 komponen,KMeans,4,0.294263,0.303798,False
+RFM (3 fitur),Ward,9,0.294224,0.239366,False
+RFM (3 fitur),KMeans,12,0.290349,0.269498,False
+RFM (3 fitur),KMeans,10,0.288278,0.256464,False
+RFM (3 fitur),Ward,8,0.286698,0.230487,False
+31 fitur dibakukan,KMeans,9,0.28398,0.281488,True
+31 fitur dibakukan,KMeans,10,0.283568,0.285993,True
+PCA 8 komponen,KMeans,8,0.28319,0.279242,True
+RFM (3 fitur),KMeans,9,0.281318,0.2493,False
+RFM (3 fitur),GMM,10,0.28057,0.253995,False
+RFM (3 fitur),GMM,9,0.277784,0.244163,False
+RFM (3 fitur),KMeans,8,0.276086,0.234057,False
+31 fitur dibakukan,KMeans,8,0.274678,0.283098,False
+RFM (3 fitur),GMM,8,0.273951,0.233423,False
+RFM (3 fitur),KMeans,6,0.273647,0.233825,False
+RFM (3 fitur),GMM,6,0.265437,0.226969,False
+"Indeks + pola, bobot pola 1,1",KMeans,9,0.261205,0.289615,True
+31 fitur dibakukan,KMeans,6,0.257428,0.276579,True
+PCA 8 komponen,KMeans,6,0.255314,0.274107,True
+RFM (3 fitur),Ward,6,0.254745,0.22064,False
+RFM (3 fitur),KMeans,4,0.236123,0.195571,False
+31 fitur dibakukan,KMeans,4,0.234329,0.244163,True
+PCA 8 komponen,KMeans,4,0.233896,0.243921,True
+RFM notebook awal,MiniBatchKMeans,4,0.195156,0.160794,False

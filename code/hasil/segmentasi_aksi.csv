@@ -1,0 +1,12 @@
+segmen,nama,pelanggan,porsi_persen,aksi,program,pembeda_1,nilai_1,populasi_1,pembeda_2,nilai_2,populasi_2,ukuran_keberhasilan,segmen_540,dasar,efek_minimum,n_per_kelompok
+0,Pelanggan inti,24129,4.8258,tanpa kontak,Sudah sering belanja tanpa diskon; pantau saja.,pesanan_per_30hari,3.57,1.17,nilai_pesanan_ribu,265,200,belanja 90 hari per pelanggan,0,3423.87,171.193,6717
+1,Aktif belanja malam,35139,7.0278,rekomendasi,"Produk dari beberapa kategori, dikirim pukul 18-21.",persen_malam,65.6,37.8,pesanan_per_30hari,2.3,1.17,pesanan 90 hari per pelanggan,1,7.66182,0.383091,3362
+2,"Aktif, terpusat satu kategori",50772,10.1544,rekomendasi,"Isi ulang dan produk baru di kategori utamanya, dikirim pagi sampai siang.",persen_kategori_utama,75.1,59.3,persen_malam,26.5,37.8,pesanan 90 hari per pelanggan,3,5.32233,0.266117,2987
+3,"Aktif, pemburu voucher",38280,7.656,voucher,Voucher dengan belanja minimum di atas nilai pesanan biasanya.,persen_voucher,69.2,37,pesanan_per_30hari,1.77,1.17,margin setelah diskon per pelanggan,2,693.698,34.6849,7102
+4,Menengah belanja malam,55344,11.0688,rekomendasi,"Produk dari beberapa kategori, dikirim pukul 18-21.",persen_malam,57.7,37.8,persen_pagi,6.2,18,persen membeli dalam 90 hari,4,87.0064,2,4437
+5,"Menengah, terpusat satu kategori",54919,10.9838,rekomendasi,"Pengingat isi ulang di kategori utamanya, dikirim pagi sampai siang.",persen_kategori_utama,77.1,59.3,persen_malam,22.1,37.8,persen membeli dalam 90 hari,5,84.0619,2,5258
+6,"Menengah, pemburu voucher",54962,10.9924,voucher,Voucher berbatas waktu.,persen_voucher,74,37,pesanan_per_30hari,0.93,1.17,persen membeli dalam 90 hari,6,80.5955,2,6138
+7,"Banyak melihat, jarang membeli",54812,10.9624,rekomendasi,Produk yang pernah dilihat atau disimpan.,sesi_per_pesanan,4.57,0.96,pesanan_per_30hari,0.4,1.17,persen membeli dalam 90 hari,8,62.4265,2,9206
+8,Mulai menjauh,53827,10.7654,ajakan kembali,Ajakan kembali tanpa diskon di kategori utamanya.,rasio_laju_90,0.39,0.95,median_recency,65,27,persen membeli dalam 90 hari,7,62.1045,2,9237
+9,Tidak aktif,59587,11.9174,tanpa kontak,Tidak dikirimi pesan massal; hanya kelompok uji yang dihubungi.,rasio_laju_90,0.07,0.95,median_recency,200,27,persen membeli dalam 90 hari,9,27.4351,2,7813
+10,Belum pernah belanja,18229,3.6458,rekomendasi,Produk terlaris untuk pesanan pertama; yang pernah melihat produk mendapat produk itu.,persen_tanpa_pesanan,100,3.6,sesi_per_30hari,0.68,1.13,persen membeli dalam 90 hari,10,50.4678,2.5,6279

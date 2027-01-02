@@ -1,0 +1,42 @@
+{
+ "terpilih": {
+  "representasi": "Indeks aktivitas + 3 PC pola",
+  "algoritma": "KMeans",
+  "k": 10
+ },
+ "r2": 0.37465877774223605,
+ "r2_ulangan": [
+  0.37465877774223605,
+  0.3740751146571107,
+  0.3701292970054822,
+  0.37410546097185043,
+  0.3741402618548239
+ ],
+ "ari": 0.8165276891275476,
+ "r2_pola": 0.230779852957341,
+ "r2_rfm_k_sama": 0.25646431680739773,
+ "r2_rfm_notebook_k4": 0.16079353437165117,
+ "r2_rfm_terbaik": 0.25646431680739773,
+ "pelanggan_540": 477031,
+ "belum_belanja_540": 16032,
+ "detik_indeks": 25.351270099999965,
+ "pemenang_jendela_awal": {
+  "representasi": "Indeks aktivitas + 3 PC pola",
+  "algoritma": "KMeans",
+  "k": 10,
+  "r2_jendela_awal": 0.3578232465528938,
+  "r2": 0.37465877774223605
+ },
+ "pasangan_rfm": [
+  4,
+  6
+ ],
+ "r2_dipilih_siluet": {
+  "representasi": "31 fitur dibakukan",
+  "algoritma": "KMeans",
+  "k": 8,
+  "r2": 0.28309769471472396,
+  "siluet_ruang_sama": 0.06753542338493429
+ },
+ "r2_indeks_tanpa_segmen": 0.41016991092536764
+}
