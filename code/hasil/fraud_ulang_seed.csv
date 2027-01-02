@@ -1,0 +1,16 @@
+model,seed,recall_250,precision_250,ap,auc
+XGBoost | 80 transaksi + profil,42,0.276803,0.3124,0.207708,0.868821
+XGBoost | 80 transaksi + profil,142,0.276449,0.312,0.205567,0.868563
+XGBoost | 80 transaksi + profil,242,0.277512,0.3132,0.20759,0.868853
+XGBoost | 80 transaksi + profil,342,0.275385,0.3108,0.204205,0.868478
+XGBoost | 80 transaksi + profil,442,0.273791,0.309,0.204542,0.868107
+"XGBoost | 80 fitur, kode kategori nominal",42,0.279993,0.316,0.206309,0.868057
+"XGBoost | 80 fitur, kode kategori nominal",142,0.276449,0.312,0.206464,0.867583
+"XGBoost | 80 fitur, kode kategori nominal",242,0.277158,0.3128,0.208745,0.867686
+"XGBoost | 80 fitur, kode kategori nominal",342,0.27893,0.3148,0.205402,0.867889
+"XGBoost | 80 fitur, kode kategori nominal",442,0.274677,0.31,0.204488,0.86757
+XGBoost | 80 + 432 riwayat,42,0.279993,0.316,0.206407,0.868239
+XGBoost | 80 + 432 riwayat,142,0.277512,0.3132,0.205992,0.868459
+XGBoost | 80 + 432 riwayat,242,0.27698,0.3126,0.205492,0.868284
+XGBoost | 80 + 432 riwayat,342,0.273613,0.3088,0.203016,0.868157
+XGBoost | 80 + 432 riwayat,442,0.276803,0.3124,0.205754,0.86825

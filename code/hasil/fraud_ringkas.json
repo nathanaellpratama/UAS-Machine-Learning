@@ -1,0 +1,22 @@
+{
+ "terpilih": "XGBoost | 80 + 432 riwayat",
+ "baseline": "Regresi logistik | 80 transaksi + profil",
+ "recall_model": 0.27999291157185896,
+ "recall_baseline": 0.2505759347864611,
+ "rata_prob_validasi": 0.011824142872312322,
+ "rata_prob_test": 0.011034386420249035,
+ "fraud_rate_validasi": 0.011286,
+ "detik_cache": 159.26124870000058,
+ "detik_refit": 58.84500069999922,
+ "gpu": true,
+ "recall_maksimum_teoretis": 0.886053517632465,
+ "terbaik_ap": "XGBoost | 80 fitur, tanpa undersampling",
+ "terbaik_auc": "XGBoost | 60 terpilih",
+ "terbaik_nominal": "LightGBM | 80 + 432 riwayat",
+ "setelan_xgb": {},
+ "model_penjelas": "XGBoost | 80 + 432 riwayat",
+ "kalibrasi_akhir": {
+  "geser": -0.4666412271462649,
+  "kemiringan": 0.8898094788550063
+ }
+}
