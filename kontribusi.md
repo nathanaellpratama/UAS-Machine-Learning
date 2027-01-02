@@ -6,21 +6,18 @@ Semua anggota wajib membaca dan menyetujui file ini sebelum dikumpulkan.
 
 | Nama | NIM | Akun GitHub | Pekerjaan | Pull request yang sudah di-merge |
 |---|---|---|---|---|
-| Nathanael Liongky Pratama | 101032300014 | [nathanaellpratama](https://github.com/nathanaellpratama) | [DIISI OLEH: Nathanael] | [DIISI OLEH: Nathanael] |
-| Prasta Arya Seta | 101032330051 | [kwa23](https://github.com/kwa23) | [DIISI OLEH: Prasta] | [DIISI OLEH: Prasta] |
+| Nathanael Liongky Pratama | 101032300014 | [nathanaellpratama](https://github.com/nathanaellpratama) | Kode, tes, dan notebook ketiga tugas di `code/`, serta ketiga CSV prediksi. Versi awalnya ditulis dengan Claude Code. | [Ritel dan kode bersama](https://github.com/telkom-ml-kelompok-7-2026/UAS-Machine-Learning/pull/1), [Fraud](https://github.com/telkom-ml-kelompok-7-2026/UAS-Machine-Learning/pull/2), [Segmentasi](https://github.com/telkom-ml-kelompok-7-2026/UAS-Machine-Learning/pull/3) |
+| Prasta Arya Seta | 101032330051 | [kwa23](https://github.com/kwa23) | Merge pull request #1, #2, dan #3, pembuatan dan pengecekan `laporan.pdf`, melengkapi `kontribusi.md`. | [Laporan dan kontribusi](https://github.com/telkom-ml-kelompok-7-2026/UAS-Machine-Learning/pull/4)  |
 
-Repo kelompok: [DIISI OLEH: kelompok]
-
-Persetujuan setelah membaca file ini:
-
-- [ ] Nathanael Liongky Pratama
-- [ ] Prasta Arya Seta
+Repo kelompok: https://github.com/telkom-ml-kelompok-7-2026/UAS-Machine-Learning
 
 ## Penggunaan AI
 
-Alat: **Claude Code** (model Claude Opus 5.6), 28 Desember 2026, 1 Januari 2027, dan 2 Januari 2027.
+Alat:
 
-Versi awal seluruh kode, notebook, dan laporan ditulis oleh AI, berdasarkan aturan kerja dan metrik utama yang ditetapkan sebelum pemodelan.
+- **Claude Code** (model Claude Opus 5.6), 28 Desember 2026, 1 Januari 2027, dan 2 Januari 2027: kode, notebook, dan versi awal laporan.
+- **Claude** di aplikasi Claude (model Claude Opus 5.6), 2 Januari 2027: pengecekan laporan.
+
 
 | Dipakai untuk | Cara hasilnya diperiksa |
 |---|---|
@@ -30,8 +27,5 @@ Versi awal seluruh kode, notebook, dan laporan ditulis oleh AI, berdasarkan atur
 | Pemilihan model dan setelan | Mengikuti metrik utama yang ditetapkan sebelum model dibandingkan |
 | Notebook dan laporan | Angka dibaca langsung dari tabel `code/hasil/`; halaman PDF diperiksa sebagai gambar |
 | Pemeriksaan akhir | Agen AI kedua yang tidak ikut menulis mencocokkan hasil dengan soal, lalu memeriksa ulang setelah temuannya diperbaiki |
+| Pencocokan `laporan.pdf` sebelum dikumpulkan | Skrip mencocokkan 787 angka di Tabel 3-15 dengan `code/hasil/` tanpa selisih; jumlah baris, header, ID ganda, dan rentang nilai ketiga CSV diperiksa; 24 tes otomatis di `code/tests` dijalankan ulang di Linux (Python 3.13) dan lulus |
 
-Semua pemeriksaan di tabel ini dijalankan oleh AI. Pemeriksaan oleh anggota kelompok:
-
-- [DIISI OLEH: Nathanael]
-- [DIISI OLEH: Prasta]
